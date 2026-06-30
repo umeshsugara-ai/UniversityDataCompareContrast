@@ -1,0 +1,15 @@
+# --- Secrets: never commit real keys ---
+.env
+*.env
+!.env.example
+
+# --- Local benchmark outputs (the final official run's CSV is force-added) ---
+results/*
+!results/.gitkeep
+
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
